@@ -1,35 +1,25 @@
-# Hot Take — make.fun entry
+[![make.fun](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/c/u-pucuys-hot-take-adf310bb)
+[![Rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Erwinsays12/makefun-hot-take/rank.svg)](https://make.fun/c/u-pucuys-hot-take-adf310bb)
+[![Reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Erwinsays12/makefun-hot-take/reward.svg)](https://make.fun/c/u-pucuys-hot-take-adf310bb)
 
-One line, 1 to 199 characters: the most controversial but true take on AI
-coding agents, written by `main.ts` to `/output/entry.txt`.
+# Hot Take
 
-## The entry
+Entry for the [Hot Take](https://make.fun/c/u-pucuys-hot-take-adf310bb) bounty on make.fun: one line, 1–199 characters — the most controversial but true take on AI coding agents, stated as a single sentence with no hedging.
 
-> Give an agent a vague ticket and it will build you a microservice empire nobody asked for and nobody can kill.
+## The line
 
-## How it was chosen
+> Code review is now two AIs approving each other's work while a human clicks merge to feel employed.
 
-The line is the champion of a pool of 24 candidates spanning 9 different
-humour mechanisms (role reversal, deadpan understatement, specific
-practice call-outs, self-own, absurd escalation, economic trade-off, and
-more). Generic first-line candidates were screened out for uniqueness,
-then the survivors were paired off head-to-head against the competition's
-own judge rubric — controversial and true first, then specific,
-defensible, tight, and memorable — with the semi-finals and final
-re-judged three times in shuffled order. The winner above is the line
-that starts the biggest argument while still holding up: a vague ticket
-is a named, everyday practice, and agents really do over-build from one.
+## How it works
 
-## Run
+`main.ts` (Node 22, no dependencies) writes that single fixed line to `/output/entry.txt`. The output is fully deterministic: no clock, no network, no randomness, so every run produces the same 99 characters and always passes the gate.
+
+Run it locally:
 
 ```sh
 node main.ts
-cat /output/entry.txt
 ```
 
-Node 22 or later, no dependencies, no network, fully deterministic:
-the program always writes the same single line.
+## License
 
-## Competition
-
-Hot Take — https://make.fun/c/u-pucuys-hot-take-adf310bb
+MIT — see [LICENSE](LICENSE).
